@@ -76,4 +76,4 @@ Uninstallation removes only the application files, its virtual environment, and 
 
 ## License
 
-No license has been assigned yet. All rights remain with their respective owners.
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
